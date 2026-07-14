@@ -1,0 +1,189 @@
+{
+  "last_updated": "2025-08-30",
+  "description": "Community-maintained MLB National League injury database tracking updates for NL stars and beyond. Data sourced from MLB.com, ESPN, Dodger Blue, LA FB Network, USA Today, True Blue LA, and other MLB media outlets.",
+  "players": [
+    {
+      "name": "Ronald Acuña Jr.",
+      "team": "Atlanta Braves",
+      "position": "Outfielder (Right Field)",
+      "status": "On IL — recovering from left knee ACL surgery; expected to miss first month of 2025 season",
+      "current_injury": {
+        "type": "Left knee ACL surgery recovery",
+        "date_reported": "2025-01-24",
+        "details": "Tore left ACL near end of May 2024; underwent surgery. Expected to miss first month or so of 2025 season. As of spring training 2025, Braves being cautious with rehab — Acuña is hitting long BP home runs and doing regular batting practice, throwing, and straight-line running drills, but has not been cleared for cutting drills. Braves want to avoid the lingering discomfort from 2022 when he returned too soon.",
+        "source": "MLB.com (Mark Bowman, Braves Beat), Rotoballer, Yahoo Sports"
+      },
+      "injury_history": [
+        {
+          "injury": "Right ACL tear",
+          "date": "2021-06-16",
+          "details": "Tore right ACL two days before the 2021 All-Star break; missed remainder of 2021 season."
+        },
+        {
+          "injury": "Left ACL tear",
+          "date": "2024-05-28",
+          "details": "Tore left ACL near the end of May 2024; limited 2024 season to 49 games (.250/.324/.420, 4 HR, 15 RBI, 16 SB)."
+        },
+        {
+          "injury": "Left hamstring strain (re-aggravated)",
+          "date": "2025-05-19",
+          "details": "Initially returned from milder hamstring strain on May 19 but re-aggravated it. Placed on IL. Hit .251 with 7 HR, 15 SB, .793 OPS in 53 games in 2025 before IL stint."
+        }
+      ],
+      "rehab_timeline": [
+        {
+          "date": "2025-02-01",
+          "details": "Arrived at Spring Training at NARF. Doing regular batting practice, throwing, and running drills in a straight line but no cutting drills yet. Hitting long home runs in cage."
+        },
+        {
+          "date": "2025-03",
+          "details": "Continued regular BP and drills. Manager Brian Snitker: He's 'probably as strong as he's ever been.' Not yet cleared for cutting/stopping/starting. Braves monitoring closely."
+        },
+        {
+          "date": "2025-04-10",
+          "details": "Traveled to Los Angeles for final medical clearances from doctors to build up running and begin a rehab assignment."
+        },
+        {
+          "date": "2025-04-23",
+          "details": "Expected to begin outfield work and cutting/stopping/starting in the coming days. Rehab assignment likely to begin around the All-Star break or shortly after."
+        },
+        {
+          "date": "2025-07 (All-Star Break)",
+          "details": "Minimal League rehab assignment expected to begin during or around the All-Star break. Anticipated return to Braves lineup shortly after."
+        }
+      ],
+      "return_status": {
+        "expected_return": "Early-to-mid July 2025 (around All-Star break)",
+        "confidence": "Cautious — Braves prioritizing long-term health over rushed return",
+        "notes": "Two surgically repaired knees (both ACLs). Career production when healthy: .275/.394/.462 with 25 HR and 25 SB since 2023. 2023 MVP season featured a 41-70 campaign. Braves signed Ha-Seong Kim to cover shortstop in Acuña's absence. At age 27, this is his third major knee surgery. Braves management emphasizes 'when we turn him loose, he will be ready.'"
+      },
+      "source": "MLB.com (Mark Bowman, Braves Beat), Rotoballer, Yahoo Sports, Atlanta Braves official communications"
+    },
+    {
+      "name": "Mookie Betts",
+      "team": "Los Angeles Dodgers",
+      "position": "Shortstop",
+      "status": "On IL — recovering from undiagnosed stomach illness; returned to play in 2025",
+      "current_injury": {
+        "type": "Post-illness recovery / lingering effects",
+        "date_reported": "2025-03-15",
+        "details": "Suffered undiagnosed stomach illness during spring training 2025. Lost approximately 15–18 pounds in two weeks. Caused him to miss the team's season-opening series in Japan. Illness was severe enough that ESPN reported he 'lost nearly 20 pounds in two weeks.' While the acute illness has passed, the weight loss and physical toll have contributed to a sluggish return. Manager Dave Roberts expressed concern about the toll on his body and mind, compounded by the death of his stepfather during this period.",
+        "source": "ESPN, MLB.com, USA Today, Total Pro Sports, Dave Roberts post-game interviews"
+      },
+      "injury_history": [
+        {
+          "injury": "Left abdominal strain",
+          "date": "2018",
+          "details": "Required a two-week IL stint. Betts noted his current illness-related absence is different and less severe than that prior experience."
+        },
+        {
+          "injury": "Left toe fracture",
+          "date": "2025-05",
+          "details": "Fractured a toe on his left foot, causing him to miss a handful of games at the end of May 2025."
+        }
+      ],
+      "rehab_timeline": [
+        {
+          "date": "2025-03-15",
+          "details": "Dave Roberts shares troubling update after Betts illness. Betts had lost significant weight and was well below game shape. Return timeline uncertain."
+        },
+        {
+          "date": "2025-03-24",
+          "details": "Betts had lost 18 pounds due to stomach illness; return date remained uncertain. Dodgers flew him home ahead of season-opening Japan series."
+        },
+        {
+          "date": "2025-04 (season opening)",
+          "details": "Missed season-opening series in Japan due to illness. Weighed in at significantly reduced body weight."
+        },
+        {
+          "date": "2025-05",
+          "details": "Fractured left toe — missed additional games. Illness combined with toe fracture made 2025 start difficult."
+        },
+        {
+          "date": "2025-05-late",
+          "details": "Returned to lineup after toe fracture. Was dealing with lingering effects of illness and working back to full form."
+        },
+        {
+          "date": "2025-08",
+          "details": "As of late August, has returned to regular play. Weight has been rebuilt. Playing shortstop for Dodgers."
+        }
+      ],
+      "return_status": {
+        "expected_return": "Returned to active play by late May / early June 2025",
+        "confidence": "Healthy weight restored; expected to contribute at high level soon",
+        "notes": "Eight-time All-Star, four-time World Series champion, six-time Gold Glove winner. The illness was one of the most severe non-baseball afflictions a Dodgers star has faced in recent memory. Combined with the death of his stepfather, 2025 has been an emotionally and physically grueling year for Betts. Dodgers are playing him at #3 in lineup behind Ohtani ahead of Freeman. His return to full health is critical for the Dodgers' NL West championship push."
+      },
+      "source": "ESPN, MLB.com, USA Today, Total Pro Sports, Dave Roberts post-game interviews, True Blue LA"
+    },
+    {
+      "name": "Freddie Freeman",
+      "team": "Los Angeles Dodgers",
+      "position": "First Base",
+      "status": "Active — managing chronic ankle issues; day-to-day with wrist contusion (resolved)",
+      "current_injury": {
+        "type": "Left wrist contusion (resolved) / Neck stinger (resolved) / Chronic right ankle issues",
+        "date_reported": "2025-08-25",
+        "details": "(1) Left wrist contusion: Took an 88 mph sinker off left wrist vs. Brewers on Aug 24, 2025. X-rays came back negative. Was day-to-day but quickly resolved — returned without missing a scheduled start. (2) Neck stinger: Suffered a neck stinger radiating into right shoulder on Aug 27, 2025 vs. Reds. Was late scratch from lineup but returned by Friday. Manager Roberts: 'Lingering effects but nothing compromising.' (3) Chronic right ankle: Underwent debridement and loose body removal in early Dec 2024. Aggravated by slipping in shower, requiring a 10-day IL stint in early 2025. Overall hitting .292 with .836 OPS as of late August 2025, though in an extended slump since June 1 (.553 OPS).",
+        "source": "MLB.com, Dodger Blue, USA Today"
+      },
+      "injury_history": [
+        {
+          "injury": "Right ankle sprain",
+          "date": "2024-09-25",
+          "details": "Sprained right ankle; missed last 3 games of regular season. Played through injury in 2024 postseason. Underwent surgery in early Dec 2024 for debridement and removal of loose bodies."
+        },
+        {
+          "injury": "Right ankle aggravation (shower slip)",
+          "date": "2025-02",
+          "details": "Aggravated surgically repaired right ankle by slipping in the shower. Placed on 10-day IL with minimum-length stint in beginning of 2025 season."
+        },
+        {
+          "injury": "Left wrist contusion",
+          "date": "2025-08-24",
+          "details": "Hit by 88 mph sinker from Brewers' Jose Quintana on left wrist. X-rays negative. Day-to-day with contusion. No scheduled games missed due to rapid assessment and clearance."
+        },
+        {
+          "injury": "Neck stinger",
+          "date": "2025-08-27",
+          "details": "Neck stinger radiating from neck into right shoulder. Late scratch from vs. Reds lineup but returned by Friday. Roberts: 'Lingering effects but nothing compromising.'"
+        }
+      ],
+      "rehab_timeline": [
+        {
+          "date": "2024-12-05",
+          "details": "Ankle surgery for debridement and removal of loose bodies from surgically repaired right ankle."
+        },
+        {
+          "date": "2025-02-02",
+          "details": "At Dodgers FanFest, Freeman stated he has yet to begin running but expressed confidence in being ready for regular season opener."
+        },
+        {
+          "date": "2025-03",
+          "details": "Spring training. Dealing with ongoing ankle management but expected to be ready for season."
+        },
+        {
+          "date": "2025-04",
+          "details": "Aggravated right ankle slipping in shower → placed on 10-day IL (minimum-length stint)."
+        },
+        {
+          "date": "2025-08-24",
+          "details": "Left wrist contusion from HBP by Brewers. X-rays negative. Cleared quickly, day-to-day, no games missed."
+        },
+        {
+          "date": "2025-08-27",
+          "details": "Neck stinger. Late scratch vs. Reds, but returned to lineup Friday."
+        },
+        {
+          "date": "2025-08-30+",
+          "details": "Off cyclists, active and playing. Management keeping eye on his chronic ankle condition deployed alongside recent acute issues."
+        }
+      ],
+      "return_status": {
+        "expected_return": "Fully active — no current active restrictions",
+        "confidence": "High for current issues (wrist and neck stinger both resolved); ongoing management required for chronic ankle condition",
+        "notes": "Took Miguel Rojas over at first base during wrist incident. Dodgers batting Corey Seager at shortstop. In 2025, Freeman has been an anchor of the Dodgers' lineup despite chronic ankle issues. If future ankle issues escalate, Dodgers could use a Rojas-Dalton Rushing platoon at first base. Freeman hit .292/.836 OPS before the wrist/neck stinger incidents. Off day on Monday expected to help him manage lingering effects."
+      },
+      "source": "MLB.com, Dodger Blue, USA Today, Dave Roberts post-game interviews"
+    }
+  ]
+}
